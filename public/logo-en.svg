@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="94" viewBox="0 0 420 94" role="img" aria-label="Yaoling Works">
+  <defs><linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#172e79"/><stop offset="0.55" stop-color="#0879ae"/><stop offset="1" stop-color="#2ed9df"/></linearGradient></defs>
+  <g fill="none" stroke="url(#g)" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M12 76L35 53V37l26-25 31 31-18 18 18 18 32-32" stroke-width="9"/>
+    <path d="M20 86l30-30 20 20 16-16 20 26" stroke-width="9"/>
+    <path d="M52 52a29 29 0 0 1 43-38 29 29 0 0 1 30 37" stroke-width="8"/>
+    <path d="M60 52a20 20 0 0 1 24-25 20 20 0 0 1 20 25" stroke-width="7"/>
+  </g>
+  <circle cx="87" cy="39" r="8" fill="#0879ae"/><path d="M108 29l25-10-7 25z" fill="#30d6dd"/>
+  <text x="150" y="61" fill="#08194e" font-family="Inter,Arial,sans-serif" font-size="44" font-weight="800" letter-spacing="-2">yaolingworks</text>
+</svg>
